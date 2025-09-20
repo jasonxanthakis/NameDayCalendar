@@ -1,0 +1,18 @@
+v0.0.0
+Created a new folder for your extension, and inside it, created the necessary files: manifest.json, popup.html, popup.css, 
+and popup.js. 
+Also created additional file, namedays.json, for the purpose of storing all namedays.
+A basic foundation for building a Chrome extension that displays all namedays by day.
+
+The extension currently has datePicker HTML component that selects days and a 'Check' button that checks if there is any 
+nameday on the selected day.
+
+v0.0.1
+Added a 'Today' button to popup.html that checks if there are any namedays for the current date.
+
+Added an event listener in popup.js to set the date on the datePicker to the current date and display any namedays for the 
+current date when the 'Today' button is clicked.
+Also added an asynchronous function that returns the namedays for the current date.
+
+v0.0.2
+Added a full dataset into namedays.json containing all namedays in www.greekboston.com/name-days/ 
