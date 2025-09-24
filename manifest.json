@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "NameDay Calendar",
-  "version": "0.0.2",
+  "version": "0.0.4",
   "description": "Check Orthodox Christian name days by date.",
   "permissions": [],
   "action": {

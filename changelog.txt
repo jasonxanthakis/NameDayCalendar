@@ -16,3 +16,11 @@ Also added an asynchronous function that returns the namedays for the current da
 
 v0.0.2
 Added a full dataset into namedays.json containing all namedays in www.greekboston.com/name-days/ 
+
+v0.0.3
+Manually entered a more complete dataset into namedays.json, containing all namedays in www.eortologio.net
+
+v0.0.4
+Converted the names displayed when the 'Check' or 'Today' buttons are clicked from text to hyperlinks.
+
+When clicking a hyperlink, the user is redirected to www.eortologio.net/giortes/ where they can get more detailed information.
